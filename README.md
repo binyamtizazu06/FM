@@ -54,3 +54,8 @@ This app uses Node.js built-in modules and JSON file storage. It is intended for
 ## YouTube / external embeds
 
 The provided YouTube channel is linked from the video portfolio and footer. Individual selected videos can be embedded in project case studies by adding their public watch URLs in the admin workspace. Availability, privacy settings, copyright permissions, playback, and regional access are controlled by YouTube and the channel owner.
+
+
+## Vercel deployment
+
+The Vercel build extracts the included website archive and publishes the complete static frontend from its `public/` directory. Portfolio, service, and site-setting reads are served from static JSON files. The original Node.js server requires persistent writable storage and is not executed as a Vercel serverless backend. Therefore the admin editor, media uploads, and enquiry inbox remain disabled on the static deployment until a persistent database, object storage, and contact-delivery provider are configured. The deployed admin route displays this limitation instead of collecting an unusable password.
